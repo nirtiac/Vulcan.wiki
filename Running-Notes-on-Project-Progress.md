@@ -5,4 +5,5 @@
 - Should run in stages to get a workable diff http://python-future.org/automatic_conversion.html 
 - really need to find out what "mostly unchanged" really means
 - You'll need to be checking that people write stuff in Py3
+- can confirm you can use all packages through https://pypi.org/project/caniusepython3/ 
 
