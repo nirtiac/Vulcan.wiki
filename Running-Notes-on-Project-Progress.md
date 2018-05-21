@@ -2,3 +2,4 @@
 - Decided to use these instructions: https://docs.python.org/3/howto/pyporting.html
 - Noted [here](http://python-future.org/compatible_idioms.html) that you're going to need to deal with all string literals manually
 - A good summary of how to write Python3 is here: http://python-future.org/compatible_idioms.html 
+- Should run in stages to get a workable diff http://python-future.org/automatic_conversion.html 
