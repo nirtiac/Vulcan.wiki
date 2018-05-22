@@ -7,3 +7,4 @@
 - You'll need to be checking that people write stuff in Py3
 - can confirm you can use all packages through https://pypi.org/project/caniusepython3/ 
 - use tox for CI https://pypi.org/project/tox/ if travis: https://stackoverflow.com/questions/37016688/how-to-run-tox-with-travis-ci 
+- this looks like a good project to get inspiration from in terms of tests etc.
