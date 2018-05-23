@@ -10,3 +10,4 @@
 - this looks like a good project to get inspiration from in terms of tests etc.
 - in terms of testing you shouldn't worry about quantity but rather quality
 - What we should follow in terms of lint https://jeffknupp.com/blog/2016/12/09/how-python-linters-will-save-your-large-python-project/ and how to install in pycharm is here: https://www.mantidproject.org/How_to_run_Pylint 
+- and automating everything is here https://www.phizzle.space/tools/pylint/makefiles/2017/08/27/tools-workflows-pylint.html 
