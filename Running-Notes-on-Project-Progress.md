@@ -9,3 +9,4 @@
 - use tox for CI https://pypi.org/project/tox/ if travis: https://stackoverflow.com/questions/37016688/how-to-run-tox-with-travis-ci 
 - this looks like a good project to get inspiration from in terms of tests etc.
 - in terms of testing you shouldn't worry about quantity but rather quality
+- What we should follow in terms of lint https://jeffknupp.com/blog/2016/12/09/how-python-linters-will-save-your-large-python-project/ 
