@@ -1,2 +1,5 @@
 - Will really need to be aware of passing session object in functions....
 - aren't alpha and lam in the selu file supposed to be dependent on the data? the values are for only if we have standardized data... is that always true? is that what the alphadropoutlayer guarantees?
+
+
+- this is the most basic example of creating a custom estimator. https://github.com/tensorflow/models/blob/master/samples/core/get_started/custom_estimator.py and explained here https://www.tensorflow.org/get_started/custom_estimators 
