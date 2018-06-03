@@ -5,3 +5,5 @@
 - this is the most basic example of creating a custom estimator. https://github.com/tensorflow/models/blob/master/samples/core/get_started/custom_estimator.py and explained here https://www.tensorflow.org/get_started/custom_estimators 
 
 - how does and will debugging proceed?
+
+- avoid adding things to the computational graph unnecessarily https://www.kdnuggets.com/2017/05/how-not-program-tensorflow-graph.html 
