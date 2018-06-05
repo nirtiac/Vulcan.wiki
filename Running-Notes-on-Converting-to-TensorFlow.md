@@ -11,3 +11,5 @@
 - hm change the print statements to log statements while you're at it?
 
 - can use deprication
+
+- how to do the ensemble: https://github.com/Hvass-Labs/TensorFlow-Tutorials/blob/master/05_Ensemble_Learning.ipynb 
