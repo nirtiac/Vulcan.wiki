@@ -9,3 +9,5 @@
 - avoid adding things to the computational graph unnecessarily https://www.kdnuggets.com/2017/05/how-not-program-tensorflow-graph.html 
 
 - hm change the print statements to log statements while you're at it?
+
+- can use deprication
