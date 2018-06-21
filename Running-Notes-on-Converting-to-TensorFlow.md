@@ -17,3 +17,5 @@
 - you can do better memory management by reading from csv using their input_fn https://developers.googleblog.com/2017/09/introducing-tensorflow-datasets.html
 
 -much more sophisticated estimator example: https://gist.github.com/peterroelants/9956ec93a07ca4e9ba5bc415b014bcca
+
+- how to use the damn datasets https://www.tensorflow.org/get_started/datasets_quickstart 
