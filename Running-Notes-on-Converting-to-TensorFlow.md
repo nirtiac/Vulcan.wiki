@@ -24,3 +24,5 @@
 
 
 - use this to save best checkpoints https://github.com/vonclites/checkmate and/or use the global step https://stackoverflow.com/questions/50178866/save-checkpoint-with-tensorflow 
+
+- nope how about here https://www.tensorflow.org/api_docs/python/tf/train/CheckpointSaverListener 
