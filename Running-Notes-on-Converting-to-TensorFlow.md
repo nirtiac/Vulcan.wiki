@@ -23,4 +23,4 @@
 - how to use the damn datasets https://www.tensorflow.org/get_started/datasets_quickstart 
 
 
-- use this to save best checkpoints
+- use this to save best checkpoints https://github.com/vonclites/checkmate 
